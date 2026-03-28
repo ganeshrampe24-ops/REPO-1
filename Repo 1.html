@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultra Creative Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #0f2027;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.hero span {
+  background: linear-gradient(45deg, #ff00cc, #ffdd00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glow-btn {
+  background: linear-gradient(45deg, #ff00cc, #3333ff);
+  border: none;
+  padding: 12px 30px;
+  color: white;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 20px #ff00cc;
+  transform: scale(1.05);
+}
+
+/* FLOATING CARDS */
+.card {
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-15px) scale(1.03);
+}
+
+.section {
+  padding: 80px 0;
+}
+
+/* SKILLS BARS */
+.skill {
+  margin-bottom: 20px;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 10px;
+}
+
+.progress-bar {
+  background: linear-gradient(45deg,#ff00cc,#3333ff);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">⚡ MyBrand</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div>
+<h1>Hi, I'm <span>Creative Dev</span></h1>
+<p class="lead">Building futuristic & stunning web experiences</p>
+<button class="glow-btn mt-3" onclick="scrollToSection('projects')">Explore Work</button>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section text-center" id="about">
+<div class="container">
+<h2>About Me</h2>
+<p>I design modern UI/UX with creativity and performance in mind.</p>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+<div class="container">
+<h2 class="text-center mb-5">Projects</h2>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card p-4">
+<h4>🔥 AI Website</h4>
+<p>Smart UI with dynamic features.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-4">
+<h4>🚀 Startup Landing</h4>
+<p>High-conversion landing page.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-4">
+<h4>🎮 Game UI</h4>
+<p>Interactive gaming dashboard.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+<div class="container">
+<h2 class="text-center mb-5">Skills</h2>
+
+<div class="skill">HTML
+<div class="progress"><div class="progress-bar" style="width:90%"></div></div>
+</div>
+
+<div class="skill">CSS
+<div class="progress"><div class="progress-bar" style="width:85%"></div></div>
+</div>
+
+<div class="skill">JavaScript
+<div class="progress"><div class="progress-bar" style="width:80%"></div></div>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section text-center" id="contact">
+<div class="container">
+<h2>Contact</h2>
+<input type="text" class="form-control mb-2" placeholder="Name" id="name">
+<input type="email" class="form-control mb-2" placeholder="Email" id="email">
+<textarea class="form-control mb-2" placeholder="Message" id="msg"></textarea>
+<button class="glow-btn" onclick="sendMsg()">Send Message</button>
+<p id="status"></p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Creative Dev | Designed with ⚡</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+function sendMsg(){
+  let n=document.getElementById('name').value;
+  let e=document.getElementById('email').value;
+  let m=document.getElementById('msg').value;
+
+  if(n && e && m){
+    document.getElementById('status').innerText="Message Sent 🚀";
+  }else{
+    document.getElementById('status').innerText="Fill all fields ⚠️";
+  }
+}
+</script>
+
+</body>
+</html>
